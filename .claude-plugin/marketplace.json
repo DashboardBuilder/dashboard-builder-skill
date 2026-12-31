@@ -1,0 +1,13 @@
+{
+  "name": "dashboard-builder",
+  "owner": {
+    "name": "Diginix Technologies"
+  },
+  "plugins": [
+    {
+      "name": "dashboard-builder",
+      "source": "./",
+      "description": "Builds charts and dashboards from your own data with the Dashboard Builder connector."
+    }
+  ]
+}
