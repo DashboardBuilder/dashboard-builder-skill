@@ -26,10 +26,21 @@ The skill does nothing without the connector.
 
 ## Install
 
+### Claude (web, desktop and mobile)
+
 1. Download `dashboard-builder.zip` from the latest
    [release](../../releases/latest).
 2. In Claude, open Settings, then Customize, then Skills, and upload the zip.
 3. Turn the skill on.
+
+### Claude Code
+
+Add this repository as a plugin marketplace, then install the plugin:
+
+```
+/plugin marketplace add DashboardBuilder/dashboard-builder-skill
+/plugin install dashboard-builder@dashboard-builder
+```
 
 ## Try it
 
@@ -37,20 +48,18 @@ The skill does nothing without the connector.
 - "Show monthly revenue by region as a donut chart."
 - "What were total sales in 2016?"
 
-## How Claude Code users install it
-- /plugin marketplace add DashboardBuilder/dashboard-builder-skill
-- /plugin install dashboard-builder@dashboard-builder
-
 ## Files
 
 | Path | Purpose |
 | --- | --- |
-| `dashboard-builder/SKILL.md` | The skill instructions Claude reads |
+| `skills/dashboard-builder/SKILL.md` | The skill instructions Claude reads |
+| `.claude-plugin/plugin.json` | Plugin details for Claude Code |
+| `.claude-plugin/marketplace.json` | Lets Claude Code install the plugin from this repository |
 
 ## Support
 
 - Connector setup and docs: https://dashboardbuilder.net/claude-connector
-- Questions: open an issue in this repo.
+- Questions: open an issue in this repository.
 
 ## License
 
