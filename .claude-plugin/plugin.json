@@ -1,0 +1,12 @@
+{
+  "name": "dashboard-builder",
+  "description": "Builds charts and dashboards from your own data with the Dashboard Builder connector.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Diginix Technologies",
+    "url": "https://dashboardbuilder.net"
+  },
+  "homepage": "https://dashboardbuilder.net/claude-connector",
+  "repository": "https://github.com/DashboardBuilder/dashboard-builder-skill",
+  "license": "MIT"
+}
