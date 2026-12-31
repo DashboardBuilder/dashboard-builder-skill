@@ -37,6 +37,10 @@ The skill does nothing without the connector.
 - "Show monthly revenue by region as a donut chart."
 - "What were total sales in 2016?"
 
+## How Claude Code users install it
+- /plugin marketplace add DashboardBuilder/dashboard-builder-skill
+- /plugin install dashboard-builder@dashboard-builder
+
 ## Files
 
 | Path | Purpose |
